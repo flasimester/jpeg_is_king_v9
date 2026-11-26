@@ -1,0 +1,27 @@
+jpeg_is_king self-test
+======================
+[PASS] Environment           Python 3.13.18 · Pillow 12.3.0 · running from source · linux · build 2026-11-17-final
+[PASS] Output: JPEG          2.3 KB -> 10.3 KB
+[PASS] Output: WEBP          2.3 KB -> 4.3 KB
+[PASS] Output: PNG           2.3 KB -> 2.2 KB
+[PASS] Output: TIFF          2.3 KB -> 4.9 KB
+[PASS] Input: .jpg           320x240 4:2:0 auto
+[PASS] Input: .png           320x240 4:4:4 auto
+[PASS] Input: .tif           320x240 4:4:4 auto
+[PASS] Input: .webp          320x240 4:2:0 auto
+[PASS] Input: .bmp           320x240 4:4:4 auto
+[PASS] Colour profile (ICC)  colour profile kept
+[SKIP] HEIC / HEIF           pillow-heif is not installed: HEIC/HEIF files cannot be opened
+[SKIP] RAW library           rawpy is not installed: RAW files (ARW, DNG ...) cannot be opened
+[PASS] RAW preview fallback  preview JPEG found inside RAW-like file (used when LibRaw cannot read a DNG)
+[PASS] Parallel batch        8 files on 3 threads without name clashes; original date kept
+[PASS] FFmpeg                /usr/local/bin/ffmpeg · ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers
+[PASS] Video: .mp4           first frame, frame at 1 s, and past-the-end fallback all OK
+[PASS] Video: .mov           first frame, frame at 1 s, and past-the-end fallback all OK
+[PASS] Video: .m4v           first frame, frame at 1 s, and past-the-end fallback all OK
+[PASS] Video: .avi           first frame, frame at 1 s, and past-the-end fallback all OK
+[PASS] Video: .mkv           first frame, frame at 1 s, and past-the-end fallback all OK
+[PASS] Error handling        corrupt, empty and missing files each give a readable error message
+
+Result: 20 passed, 0 failed, 2 skipped
+Skipped items are formats this computer / build cannot handle (see the detail).
